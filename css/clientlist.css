@@ -27,6 +27,34 @@ body{
     
 }
 
+@media screen and (max-width:1024px){
+  #myTable{
+    width: 95%;
+  }
+
+    #myTable thead tr th:nth-child(1), 
+    #myTable thead tr th:nth-child(1) {
+    width: 15% !important;
+    }
+       #myTable thead tr th:nth-child(2), 
+    #myTable thead tr th:nth-child(2) {
+    width: 20% !important;
+    }
+       #myTable thead tr th:nth-child(3), 
+    #myTable thead tr th:nth-child(3) {
+    width: 20% !important;
+    }
+      #myTable thead tr th:nth-child(4), 
+    #myTable thead tr th:nth-child(4) {
+    width: 15% !important;
+    }
+      #myTable thead tr th:nth-child(5), 
+    #myTable thead tr th:nth-child(5) {
+    width: 50% !important;
+    }
+    
+}
+
 
 .wrapper{
     display: flex;

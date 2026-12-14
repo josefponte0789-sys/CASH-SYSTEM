@@ -157,13 +157,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
         dateFormat.setDate(client.dateTime, false, "Y-m-d h:i K");
         dateOfCheckFormat.setDate(client.dateOfCheck, false, "Y-m-d");
+        videoDate.textContent = dateTimeInput.value;
+
 
 
 
   
     }
 
-    loadClient();
+    
 
     function stopCamera() {
         if (stream) {
@@ -220,7 +222,7 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     
 
-
+loadClient();
 
 
     const showConfirmDialog = document.getElementById("saveDataButton").addEventListener("click", function () {

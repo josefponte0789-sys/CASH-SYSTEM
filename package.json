@@ -1,6 +1,6 @@
 {
   "name": "CASH",
-  "version": "1.0.8",
+  "version": "1.0.10",
   "description": "",
   "main": "main.js",
   "scripts": {
@@ -12,7 +12,7 @@
   "author": "J.R. Ponte",
   "license": "ISC",
   "devDependencies": {
-    "@electron/rebuild": "^4.2.0",
+    "@electron/rebuild": "^4.2.1",
     "electron": "^44.4.5",
     "electron-builder": "^26.15.3"
   },
